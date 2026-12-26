@@ -1,42 +1,28 @@
 # Task board
 
-Build order for the restart. Complete each item, get review, then move on.
+Current priority (owner instruction, 2026-12-26 17:48): finish Episode 1.
 
-Status keys: TODO, IN PROGRESS, IN REVIEW, APPROVED, HOLD
+## Episode 1 production
 
-All creative work is a PROPOSAL until the owner approves it. Canon is tracked in `PRODUCTION/CANON_AND_APPROVAL_LOG.md`.
+- [x] Review canon and approved Episode 1 story beats
+- [x] Correct screenplay, scene breakdown, shot list and storyboard (no White Dragon)
+- [x] Build procedural 3D characters: Ren (modern and Astoria outfits), Elaria, Ereya, shopkeeper, four goblins, forest beast
+- [x] Build five procedural 3D environments: Japan street and crossing, space between, Astoria forest and stream, goblin camp, forest road above the kingdom
+- [x] Animate and render 16 shots (1212 frames, Cycles CPU, 480x270, 12 fps)
+- [x] Add music, draft voices and sound effects; assemble preview v0.1 (1:41)
+- [x] Commit preview MP4, key frames and production scripts to GitHub
+- [ ] Owner and ChatGPT review of preview v0.1
+- [ ] Connect ElevenLabs and enter approved voice IDs; regenerate dialogue and remix
+- [ ] Polish weak shots and character likeness
+- [ ] Final render at 1080p / 24 fps on a GPU workstation
 
-## Stage 1 - Foundations
+## Paused by the new priority
 
-- [x] 1. Project identity and creative vision (PROJECT_BIBLE/) - DONE as proposal, awaiting owner answers
-- [x] 2. Original anime premise and world (STORY/) - PARTIAL: canon only, full core story text still missing
-- [x] 3. Story bible (STORY/) - PARTIAL: not written yet, waits on core story
-- [x] 4. Character bible (CHARACTERS/) - DONE as proposal for 4 characters
-- [x] 5. Power and evolution system (WORLD_BUILDING/) - PARTIAL: not canon, open questions listed
-- [x] 6. Visual art direction (PROJECT_BIBLE/) - UPDATED to 3D-first target, awaiting owner approval
-- [ ] 7. Environment concepts (ENVIRONMENTS/) - TODO (forest POC still exists)
-- [x] 8. Animation and rendering pipeline (PRODUCTION/, RENDERING/) - 3D POC done, awaiting review
-- [x] 9. Episode 1 screenplay draft (EPISODES/EPISODE_001/) - DRAFT PROPOSAL, needs ChatGPT and owner review
-- [x] 10. Episode 1 storyboard and shot list (STORYBOARDS/) - DRAFT PROPOSAL, needs review
+- ChatGPT 3D/VFX POC review tasks: evidence page, .blend downloads, rebuild check, TOOLS_AND_LIMITS fix, compositing note, second visual-quality test.
+- Done: POC .blend files, stills, six frames and MP4 are now in `RENDERING/PROOF_OF_CONCEPT_3D/renders/`.
 
-## Technical proof of concept (owner priority, 2026-12-26)
+## Pending owner decisions
 
-- [x] Install and run Blender headless in the cloud workspace (bpy 4.2.0, Cycles CPU)
-- [x] Investigate Geometry Nodes, shaders, volumetrics, engines
-- [x] Build procedural forest (terrain, trees, rocks, grass, mist, lighting, camera)
-- [x] Render forest still at 1280x720
-- [x] Build animated fire spell VFX (circle, gather, fireball, launch, impact, sparks, smoke, light)
-- [x] Render 108-frame animation and hero still
-- [x] Write technical report
-- [ ] Owner and ChatGPT review of the POC
-- [ ] Decide GPU render route (owner machine or rented cloud GPU)
-
-## Stage 2 - Production
-
-- [ ] Build Episode 1 assets and scenes - HOLD until POC is reviewed and approved
-
-## Next up
-
-- Review the 3D POC (see `RENDERING/PROOF_OF_CONCEPT_3D/`).
-- Send the full core story text so the story bible and Episode 1 screenplay can be corrected.
-- Approve character sheets and visual direction.
+- Approved ElevenLabs voice IDs for Ren, Ereya and Elaria, or connect ElevenLabs.
+- Approve or change the new PROPOSAL names and details in Episode 1: kingdom name Alden, goblins, forest beast, shopkeeper.
+- Choose the GPU render route for final quality.
