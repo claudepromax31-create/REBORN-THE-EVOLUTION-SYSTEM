@@ -1,0 +1,42 @@
+name: add ep1 upgrade
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download upgrade test outputs and sources
+        run: |
+          set -e
+          R=REBORN_EP01_CINEMATIC_UPGRADE
+          mkdir -p $R/out $R/src
+          get() { curl -sS -m 240 -X POST -o "$2" "$1"; }
+          get https://temp.sh/KqyLY/UPGRADED_S06_hero_1280x720_f036.png $R/out/UPGRADED_S06_hero_1280x720_f036.png
+          get https://temp.sh/SpgSj/UPGRADED_S06_test_anim_480x270_12fps.mp4 $R/out/UPGRADED_S06_test_anim_480x270_12fps.mp4
+          get https://temp.sh/ikykT/COMPARE_S06_before_after.png $R/out/COMPARE_S06_before_after.png
+          get https://temp.sh/WzBmI/UPGRADED_S06_anim_frames_strip.png $R/out/UPGRADED_S06_anim_frames_strip.png
+          get https://temp.sh/oVAbO/upg_lib.py $R/src/upg_lib.py
+          get https://temp.sh/BXSfj/upg_elaria.py $R/src/upg_elaria.py
+          get https://temp.sh/abaGw/upg_scene_elaria.py $R/src/upg_scene_elaria.py
+          ls -l $R/out $R/src
+          test $(stat -c%s $R/out/UPGRADED_S06_hero_1280x720_f036.png) -gt 900000
+          test $(stat -c%s $R/out/COMPARE_S06_before_after.png) -gt 500000
+          test $(stat -c%s $R/out/UPGRADED_S06_test_anim_480x270_12fps.mp4) -gt 200000
+          test $(stat -c%s $R/src/upg_scene_elaria.py) -gt 8000
+          test $(stat -c%s $R/src/upg_elaria.py) -gt 8000
+          head -c 12 $R/out/UPGRADED_S06_test_anim_480x270_12fps.mp4 | grep -q ftyp
+      - name: Commit and remove this workflow
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add REBORN_EP01_CINEMATIC_UPGRADE
+          git rm .github/workflows/add_ep1_upgrade.yml
+          git commit -m "feat(upgrade): add cinematic upgrade test scene S06 (Elaria golden light) renders and procedural source"
+          git push
