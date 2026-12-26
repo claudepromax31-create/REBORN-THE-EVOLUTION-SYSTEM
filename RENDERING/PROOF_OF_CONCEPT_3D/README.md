@@ -10,15 +10,19 @@ Status: rendered and ready for owner + ChatGPT review. Not approved. Episode pro
 | NODE_SETUPS.md | Geometry Nodes and shader node setups used |
 | src/build_forest.py | Script that builds and renders the procedural forest |
 | src/build_fire_spell.py | Script that builds and renders the fire spell animation and stills |
+| renders/fire_spell_demo_480x270_24fps.mp4 | Rendered fire spell animation (108 frames, 4.5 s, 325 KB) |
 
-## Rendered outputs (not committed here)
+## Rendered outputs
 
-The render files exist in the FreeBuff workspace and could not be pushed through this chat's GitHub file size limit:
+Committed here:
+
+- renders/fire_spell_demo_480x270_24fps.mp4 (108 frames, 4.5 s, 325 KB)
+
+The other render files exist in the FreeBuff workspace and are too large for this chat's GitHub upload:
 
 - out/forest.blend (4.8 MB), out/fire_spell.blend (3.2 MB)
 - out/forest_still_1280x720_48spp.png
 - out/fire_spell_hover_still_960x540_48spp.png
-- out/fire_spell_demo_480x270_24fps.mp4 (108 frames, 4.5 s)
 - out/anim_frames/f_0001.png ... f_0108.png
 
 Both scripts use fixed random seeds, so running them rebuilds the same scenes, stills, frames and .blend files.
