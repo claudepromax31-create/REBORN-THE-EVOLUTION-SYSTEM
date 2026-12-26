@@ -27,7 +27,9 @@ jobs:
           get https://temp.sh/STagQ/links.txt $R/src/audio_links.txt
           ls -l $R/renders $R/src
           test $(stat -c%s $R/renders/EPISODE_001_PREVIEW_v0.1_480x270.mp4) -gt 5000000
-          head -c 3 $R/renders/EPISODE_001_PREVIEW_v0.1_480x270.mp4 | grep -q ftyp
+          test $(stat -c%s $R/renders/EPISODE_001_KEYFRAMES.png) -gt 500000
+          test $(stat -c%s $R/src/shots.py) -gt 10000
+          head -c 12 $R/renders/EPISODE_001_PREVIEW_v0.1_480x270.mp4 | grep -q ftyp
       - name: Commit and remove this workflow
         run: |
           set -e
