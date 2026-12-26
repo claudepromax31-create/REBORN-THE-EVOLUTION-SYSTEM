@@ -1,0 +1,43 @@
+name: add POC binaries
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download blend files, stills and frames
+        run: |
+          set -e
+          D=RENDERING/PROOF_OF_CONCEPT_3D/renders
+          mkdir -p $D/frames
+          get() { curl -sS -m 180 -X POST -o "$2" "$1"; }
+          get https://temp.sh/IWgok/forest.blend $D/forest.blend
+          get https://temp.sh/ZaMHb/fire_spell.blend $D/fire_spell.blend
+          get https://temp.sh/HdTmq/forest_still_1280x720_48spp.png $D/forest_still_1280x720_48spp.png
+          get https://temp.sh/TWgSY/fire_spell_hover_still_960x540_48spp.png $D/fire_spell_hover_still_960x540_48spp.png
+          get https://temp.sh/nZNUE/f_0008.png $D/frames/f_0008.png
+          get https://temp.sh/byNrd/f_0034.png $D/frames/f_0034.png
+          get https://temp.sh/KVjDO/f_0062.png $D/frames/f_0062.png
+          get https://temp.sh/LKUpk/f_0082.png $D/frames/f_0082.png
+          get https://temp.sh/TksXn/f_0096.png $D/frames/f_0096.png
+          get https://temp.sh/StTGe/f_0106.png $D/frames/f_0106.png
+          ls -l $D $D/frames
+          ls -l $D/forest.blend | awk '{exit !($5 > 4000000)}'
+          ls -l $D/fire_spell.blend | awk '{exit !($5 > 3000000)}'
+          head -c 7 $D/forest.blend | grep -q BLENDER
+          head -c 7 $D/fire_spell.blend | grep -q BLENDER
+      - name: Commit and remove this workflow
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add RENDERING/PROOF_OF_CONCEPT_3D/renders
+          git rm .github/workflows/add_poc_binaries.yml
+          git commit -m "feat(3d-poc): add blend files, original-resolution stills and six key frames"
+          git push
