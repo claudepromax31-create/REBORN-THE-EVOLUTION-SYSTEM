@@ -1,8 +1,20 @@
-# REBORN: THE EVOLUTION SYSTEM
+# THE GODDESS'S GIFT: A SECOND LIFE
 
-An original, cinematic anime series built step by step by two AI collaborators, with final creative decisions made by the project owner.
+An original, cinematic anime series built step by step by two AI collaborators, with final creative decisions made by the project owner, Umesh Khatri.
 
-Status: **Pre-production. Starting from zero.** No story, characters or scenes have been written yet.
+Status: **Pre-production.** Approved canon is small. All other material is a proposal for review.
+
+Repository name: `REBORN-THE-EVOLUTION-SYSTEM` (older working name, rename pending owner approval).
+
+## Approved canon
+
+See `PRODUCTION/CANON_AND_APPROVAL_LOG.md` for the only source of truth.
+
+- Takahashi Ren: protagonist.
+- Ereya: first companion. Pink-haired anime mage with a magical staff. Cheerful, caring and slightly stubborn. Uses offensive magic and healing. Friendship with Ren grows toward romance.
+- Elaria: Supreme Goddess of Astoria.
+- Astoria: the fantasy world.
+- White Dragon: guardian who tests Ren and later becomes an ally in human form.
 
 ## Team roles
 
@@ -19,39 +31,27 @@ Status: **Pre-production. Starting from zero.** No story, characters or scenes h
 - Makes shot lists, storyboards and camera directions.
 - Designs VFX, lighting and procedural modelling instructions.
 - Reviews documents, scripts, assets and technical work.
-- Gives corrections and improvements before production moves on.
 
-### Project Owner - Umesh Khatri
+### Project Owner
 - Makes all final creative decisions.
 - Approves major story changes, character designs and milestones.
 
-## Workflow
-
-1. FreeBuff creates or updates the relevant files here.
-2. FreeBuff records what is done and what needs review.
-3. ChatGPT reads the files and gives corrections and recommendations.
-4. FreeBuff applies approved changes.
-5. Both agents keep the documents in sync.
-6. The owner approves milestones.
-
-Never silently overwrite important work. Use commits for history and branches or pull requests for changes that need review.
-
-## Folder structure
+## Folder guide
 
 | Folder | Purpose |
 | --- | --- |
-| PROJECT_BIBLE/ | Project identity, creative vision, rules |
-| STORY/ | Story bible and overall narrative |
-| CHARACTERS/ | Character bible, designs, profiles |
-| WORLD_BUILDING/ | World, lore, power and evolution system |
-| ENVIRONMENTS/ | Environment concepts and layouts |
+| PROJECT_BIBLE/ | Project identity, creative vision, art direction |
+| STORY/ | Story bible |
+| CHARACTERS/ | Character reference documents |
+| WORLD_BUILDING/ | Astoria, the Goddess, power rules |
+| ENVIRONMENTS/ | Environment concepts |
 | CONCEPT_ART/ | Concept art and visual references |
 | STORYBOARDS/ | Storyboards, shot lists, camera plans |
-| EPISODES/ | Episode scripts and production notes |
-| ASSETS/ | Models, textures, VFX and audio |
+| EPISODES/ | Episode scripts and breakdowns |
+| ASSETS/ | Models, textures, VFX, audio lists and files |
 | ANIMATION/ | Animation files, rigs, motion plans |
-| RENDERING/ | Pipeline, settings, render outputs |
-| PRODUCTION/ | Schedules, tool notes, setup docs |
-| REVIEWS/ | Review notes from ChatGPT and owner approvals |
+| RENDERING/ | Pipeline notes and test renders |
+| PRODUCTION/ | Canon log, schedules, tool notes |
+| REVIEWS/ | Review notes and approvals |
 
-See `TASKS.md` for the build sequence and `CHANGELOG.md` for history.
+See `TASKS.md` for build status and `CHANGELOG.md` for history.
