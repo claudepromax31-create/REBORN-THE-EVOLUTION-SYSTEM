@@ -1,103 +1,59 @@
 # Episode 1 - Storyboard Descriptions
 
-Status: PROPOSAL. Text storyboard for review. No final frames exist.
+Status: v0.2, rewritten 2026-12-26 from the approved Episode 1 story. Text storyboard for the 3D production. No White Dragon.
 
-Each shot is described for a compositing pipeline: a background layer, character layers, a light and VFX pass, and an audio cue. Labels: WIDE, MEDIUM, CLOSE, OTS (over the shoulder), POV, ECU (extreme close-up).
+## Scene 1 - Modern Japan, school road (evening)
 
-## Scene 1 - Meadow
+**S01.** MEDIUM, tracking beside Ren as he walks home along a Tokyo street. Houses, vending machine, power lines, warm sunset light. He carries his school bag. Slow camera glide matching his steps.
 
-**S01.** WIDE. Slow tilt down from blue sky to grass. Clouds drift, light wind moves the grass. Ren lies in the grass, small in frame. Audio: wind, soft birds, distant chime.
+**S02.** MEDIUM, slow push on the bakery window. Ren counts coins, buys one bread, bows. The shopkeeper smiles from inside the warm window light. Ren takes a bite and walks on.
 
-**S02.** MEDIUM, low angle. Ren sits up, looks at his hands. Hair moves in the wind.
+## Scene 2 - Crossing
 
-**S03.** ECU on Ren's hand on his chest, then CLOSE on his face. He says: "I was dead." Soft key light from upper left.
+**S03.** WIDE. People at the crossing. Light turns green. A delivery truck swings around the corner too fast. Headlights flare into frame.
 
-## Scene 2 - The Goddess
+**S04.** CLOSE on Ren's face as light fills it, cut to full white. Hard stop of sound, one chime.
 
-**S04.** WIDE. Light opens in the sky. The grass bends away from it. Elaria appears inside the glow. Camera pushes in slowly.
+## Scene 3 - The space between
 
-**S05.** MEDIUM, low angle on Elaria with halo light behind her. Rim light on her hair and robes.
+**S05.** WIDE. A sea of stars. Warm gold light gathers into a beam. Elaria stands in it: silver-white flowing hair, white and gold robes, gold halo ring, glowing particles rising around her. Slow push in.
 
-**S06.** OTS from behind Elaria toward Ren, small in the lower frame. He shields his eyes.
+**S06.** MEDIUM, slow orbit around Elaria. Halo light, rim light on hair, robe hem glowing. She speaks softly. Soft falling light motes.
 
-**S07.** CLOSE on Ren. The warm light reflects on his face.
+**S07.** CLOSE on Ren, lit warm gold, looking up. Light folds inward around him. Fade to white.
 
-**S08.** MEDIUM on Elaria. As the light folds inward, she fades with falling particles. End with a blink of light.
+## Scene 4 - Astoria forest stream
 
-## Scene 3 - Forest edge
+**S08.** WIDE, crane down through mist and god rays from the canopy to the stream. Tall procedural trees, ferns and grass, a small stream. Ren lies in the grass and sits up.
 
-**S09.** WIDE. Ren walks toward the tree line. Wind drops. Grass still.
+**S09.** MEDIUM. Ren drinks from the stream, examines a strange glowing fruit, takes a bite. He freezes at a growl from the trees.
 
-**S10.** POV through the grass. Two glowing eyes open between the trees. Slow push-in.
+## Scene 5 - Monster encounter
 
-**S11.** MEDIUM. Ren steps back, looks down as his foot catches on a root.
+**S10.** MEDIUM, slow push through the mist. A large dark beast steps out of the trees, amber eyes glowing, claws out.
 
-## Scene 4 - Ereya arrives
+**S11.** WIDE, fast tracking. Ren runs through the forest, jumps roots, slips down a bank and climbs a tree. The beast rears below, then the camera catches Ren's face as a distant girl's shout reaches him.
 
-**S12.** WIDE, fast. A pink beam crosses the frame and hits the ground between Ren and the shadow. Flash frame. Camera shake.
+## Scene 6 - Goblin camp
 
-**S13.** MEDIUM, hero angle on Ereya landing. Staff in both hands, hair settling. Pink glow on the ground.
+**S12.** WIDE, slow pan across the clearing. Campfire, stolen bags, four green goblins with clubs. Ereya is tied to a wooden pole, pink hair bright in the daylight, her silver staff lying in the dirt. She shouts at the goblins. Ren peeks from a bush.
 
-**S14.** CLOSE on Ereya. Bright smile, then back to the threat: "He is not yours today!"
+## Scene 7 - Ren moves
 
-**S15.** WIDE from behind Ren. Ereya draws a pink-gold magic circle in the air with her staff. Circle rotates, light spills on the grass.
+**S13.** MEDIUM. Ren throws a stone: it strikes the cooking pot and the goblins spin around. Ren darts in and slides the staff to Ereya. The pink crystal flares.
 
-**S16.** MEDIUM. The shadow creature turns and runs between the trees. Mist settles.
+## Scene 8 - Ereya's magic
 
-**S17.** TWO-SHOT. Ereya lowers her staff, smiles and greets Ren. Cheerful, pink hair moving in the wind.
+**S14.** WIDE, push in. A pink-gold magic circle spins open on the ground under Ereya. Light runs up the staff and a bright arc sweeps the clearing. The goblins fly backward into the bushes and flee. Ereya snaps her ropes free.
 
-**S18.** CLOSE on Ren's arm and the small cut. Soft green-gold glow from Ereya's hand covers the wound. Cut fades.
+**S15.** TWO-SHOT. Ereya laughs and lowers the staff. She notices Ren's scratched arm and heals it with a soft green-gold glow. The scratch closes. Names are exchanged.
 
-**S19.** MEDIUM. Ereya turns and walks toward the road. She waves for Ren to follow. He walks after her.
+## Scene 9 - Forest road above the kingdom
 
-## Scene 5 - Hill road
+**S16.** WIDE, crane up and pull back. Ren and Ereya walk along a grassy road out of the trees. Below, a walled kingdom with towers and a castle sits in a wide sunlit valley. She waves him on. They walk toward it. Fade out.
 
-**S20.** WIDE, slow pan. Rolling green hills, a winding road, far towers in sun haze. Ren and Ereya small on the road.
+## Camera rules
 
-**S21.** TRACKING MEDIUM, side view. The two walk and talk. Parallax layers: grass, road, hills, sky.
-
-**S22.** CLOSE on Ereya as she hears "Elaria." Her eyes widen, then she smiles.
-
-**S23.** MEDIUM TWO-SHOT. Ereya points toward the hill with her staff. The light is warm and open.
-
-## Scene 6 - The trial
-
-**S24.** WIDE establishing. Stone pillars on a high plateau, wind and mist. Slow push-in.
-
-**S25.** WIDE, low angle. The White Dragon uncoils from behind the pillars. Wings open like sails. Pale blue light.
-
-**S26.** CLOSE on the dragon's eye, then on Ren's face. Dragon: "Why should you pass?"
-
-**S27.** MEDIUM on Ren. He steps forward. Wind pulls his hair and clothes. Answer: "I only know I was given another chance."
-
-**S28.** WIDE. Dragon lowers its head. Blue wind pushes against Ren and Ereya. Ereya plants her staff. Light particles fly past the camera.
-
-**S29.** MEDIUM, slow motion. The tail sweeps toward Ereya. Ren steps in front of her and raises his arms.
-
-**S30.** CLOSE on Ren's face, eyes shut, then open as the wind stops. Silence.
-
-**S31.** OTS from Ren. The tail hovers a finger's width away. The dragon's gaze softens.
-
-## Scene 7 - Ally
-
-**S32.** WIDE. White light wraps around the dragon. Camera pulls back slightly.
-
-**S33.** MEDIUM. The light falls away. The White Dragon stands in human form: white hair, white and silver robes, pale gold eyes.
-
-**S34.** TWO-SHOT. Ren looks up, surprised. The Dragon speaks: "I will walk with you."
-
-**S35.** WIDE, long. Mist opens below the plateau. Far towers catch the sunlight. Ren, Ereya and the Dragon stand at the edge.
-
-## Scene 8 - Ending
-
-**S36.** WIDE, sunset. Three figures on the hill. Warm orange light with long shadows. Slow crane up.
-
-**S37.** MEDIUM TWO-SHOT. Ereya smiles at Ren and lifts her staff. A small pink spark rises from the crystal.
-
-**S38.** WIDE, sky. A thin line of warm light crosses the clouds. Elaria watches from the light, then fades. Fade to white.
-
-## Camera rules for all shots
-
-- One move per shot. Slow and readable.
-- Parallax only between clear layers: far sky, far mountains, mid hills, ground, foreground grass.
-- Light direction stays fixed within a scene.
+- One clear move per shot.
+- Keep 180-degree line between Ren and Ereya.
+- Warm gold for Elaria, cool green and warm sun for Astoria day, pink-gold for Ereya's magic.

@@ -20,14 +20,11 @@ Rules:
 | 2026-12-26 | Astoria | CANON, owner approved | The fantasy world of the story. |
 | 2026-12-26 | White Dragon | CANON, owner approved | Guardian who tests Ren. Eventually becomes an ally in human form. |
 | 2026-12-26 | Owner authorization to move into pre-production | CANON, owner approved | Pre-production work starts. Screenplay and storyboard still need approval before any episode render. |
+| 2026-12-26 | Episode 1 approved story outline | CANON, owner approved | Owner message, 17:48: Ren's ordinary life in modern Japan; his traffic accident and death; meeting Goddess Elaria; reincarnation in Astoria; first survival experiences and monster encounters; meeting and rescuing Ereya from goblins; ending with Ereya inviting him to the nearby kingdom. The White Dragon does NOT appear in Episode 1. |
+| 2026-12-26 | Episode 1 production priority | CANON, owner approved | Owner instruction, 17:48: prioritize actual Episode 1 production. Approved character designs, names, personalities, abilities, voices and story decisions must be preserved. No new canon without approval. |
 
 ## Pending approval
 
-- All character details, story events, world lore and visuals not listed above are PROPOSAL.
-- The owner has not yet given the full core story text to the repository. The Episode 1 screenplay draft uses only the canon above and marks every event as a proposal.
+- The Episode 1 story outline above is approved. New details written around it are PROPOSAL: the kingdom name Alden, the goblins, the forest beast, the shopkeeper, Ren's truck detail and all dialogue.
+- All character details, world lore and visuals not listed in the log are PROPOSAL.
 - Repository name is still REBORN-THE-EVOLUTION-SYSTEM. Renaming it to match the new title needs owner approval.
-
-## Earlier status notes (2026-12-26 initial setup)
-
-- Creative canon: NOT YET DEFINED, superseded by the approved canon above.
-- Production readiness: NOT YET APPROVED. Waiting on screenplay, storyboard and proof of concept.

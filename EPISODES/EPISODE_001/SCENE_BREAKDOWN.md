@@ -1,30 +1,34 @@
 # Episode 1 - Scene Breakdown
 
-Status: PROPOSAL. Companion to SCREENPLAY.md.
+Status: v0.2, rewritten 2026-12-26 from the owner's approved Episode 1 story. Companion to SCREENPLAY.md. No White Dragon in Episode 1.
 
-Target length: 2:00 (proposal). 8 scenes, about 40 shots. See `STORYBOARDS/EPISODE_001_SHOT_LIST.md`.
+Target length: about 1:44 (PROPOSAL). 9 scenes. 16 shots. See `STORYBOARDS/EPISODE_001_SHOT_LIST.md`.
 
 | Scene | Location | Time | Characters | Beat | Proposed length |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Astoria meadow | Day | Ren | Ren wakes in a new world. | 0:12 |
-| 2 | Sky over the meadow | Day | Ren, Elaria | Elaria gives the gift: a second life. | 0:20 |
-| 3 | Forest edge | Day | Ren | First danger, a shadow in the trees. | 0:10 |
-| 4 | Forest edge | Day | Ren, Ereya | Ereya saves Ren, heals him, gives her name. | 0:30 |
-| 5 | Hill road | Day | Ren, Ereya | Friendship starts. Ereya explains Astoria and the guardian. | 0:20 |
-| 6 | Ancient shrine | Day | Ren, Ereya, White Dragon | The trial: Ren moves to protect Ereya. | 0:26 |
-| 7 | Ancient shrine | Day | Ren, Ereya, White Dragon | The dragon takes human form and joins them. | 0:14 |
-| 8 | Hill above Astoria | Sunset | Ren, Ereya, Dragon, Elaria | Closing shot. The journey begins. | 0:10 |
+| 1 | Modern Japan, school road | Evening | Ren, shopkeeper | Ren's ordinary life. | 0:14 |
+| 2 | Crossing | Evening | Ren | Traffic accident and death. | 0:06 |
+| 3 | Space between | Timeless | Ren, Elaria | Meeting Elaria. The gift of a second life. | 0:18 |
+| 4 | Astoria forest stream | Day | Ren | Reincarnation. First survival steps. | 0:14 |
+| 5 | Astoria forest | Day | Ren, beast | First monster encounter. Ren escapes. | 0:14 |
+| 6 | Goblin camp | Day | Ren, Ereya, goblins | Ren finds Ereya captured by goblins. | 0:07 |
+| 7 | Goblin camp | Day | Ren, Ereya, goblins | Ren frees the staff. Ereya gets her magic back. | 0:06 |
+| 8 | Goblin camp | Day | Ren, Ereya, goblins | Ereya's magic drives the goblins off. Healing. Names. | 0:14 |
+| 9 | Forest road above the kingdom | Day | Ren, Ereya | Ereya invites Ren to the nearby kingdom. Closing walk. | 0:08 |
 
-Total: about 2:12. Needs trimming in review.
-
-## Beat functions
-
-- Scenes 1-2: premise and the gift.
-- Scenes 3-4: action and the first companion.
-- Scene 5: world and rule setup.
-- Scenes 6-7: trial and new ally.
-- Scene 8: image that closes the episode.
+Total: about 1:41.
 
 ## Canon notes
 
-The five approved canon items are used. The meeting, the shadow creature, the trial and the ending are proposals and need owner approval.
+- Beats and order are the owner's approved Episode 1 story.
+- The White Dragon is removed from Episode 1.
+- Alden (the kingdom name), the goblins, the forest beast, the shopkeeper and all dialogue are PROPOSAL.
+- Every approved character look and personality is kept as recorded in CHARACTERS/.
+
+## New items that need owner approval
+
+- Kingdom name: Alden (PROPOSAL).
+- Ren's death: a delivery truck at a crossing (PROPOSAL detail of the approved "traffic accident").
+- Goblins: four small green goblins with clubs and no speech beyond squeals (PROPOSAL).
+- Forest beast: large dark beast with glowing amber eyes (PROPOSAL).
+- Ereya's capture: goblins took her staff while she gathered herbs (PROPOSAL).
