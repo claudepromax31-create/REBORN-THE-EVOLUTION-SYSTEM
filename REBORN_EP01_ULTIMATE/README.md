@@ -3,20 +3,32 @@
 Full rebuild of Episode 1 of *The Goddess's Gift: A Second Life* (Ren Takahashi, Elarion, Astoria).
 Built from scratch in Blender 4.2.9 (EEVEE Next). Original models, animation, VFX, audio and music.
 
+## Watch and download (public links)
+
+| File | Direct link | Backup |
+|---|---|---|
+| Final video (MP4, 38.7 MB) | https://temp.sh/YZWKS/reborn_ep01_ultimate.mp4 | https://gofile.io/d/9doHN1uQ |
+| Subtitles (SRT) | https://envs.sh/KWtSq0Ov.srt | https://temp.sh/KMmJE/reborn_ep01.srt |
+| Contact sheet (JPG) | https://envs.sh/YEXTxHJA.jpg | https://temp.sh/ofkGa/contact_sheet.jpg |
+
+The temp.sh pages play the MP4 inline in a browser (use the download button to save the file). The gofile link is a second copy of the film. The envs.sh links return the raw file. temp.sh keeps files for 3 days.
+
 ## Deliverables
 
 | What | Path |
 |---|---|
 | Final video | `final/reborn_ep01_ultimate.mp4` (1920x1080, 24 fps, 1020 frames, 42.5 s, H.264 + AAC, subtitles burned in) |
 | Subtitles | `final/reborn_ep01.srt` (13 cues, exact text and timing from the reference SRT) |
-| Master Blender file | `out/REBORN_EP01_ULTIMATE.blend` (16 scenes, S01-S16) |
-| Per-shot Blender files | `out/blend/S01.blend ... S16.blend` |
-| Preview sheet | `final/contact_sheet.jpg` (22 frames from the final MP4) |
+| Master Blender file | `out/REBORN_EP01_ULTIMATE.blend` (16 scenes, S01-S16) - not in the repo |
+| Per-shot Blender files | `out/blend/S01.blend ... S16.blend` - not in the repo |
+| Contact sheet | `final/contact_sheet.jpg` (25 frames from the final MP4) - see link above |
 | QC report | `docs/QC_REPORT.md` |
 | Assets and audio | `docs/ASSETS_AND_AUDIO.md` |
-| Audio mix | `audio/reborn_ep01_audio.wav` (+ `audio/voices/voice_01.wav ... voice_13.wav`) |
-| Frames | `frames/<SHOT>/f_####.jpg` (global frame number 1-1020) |
-| Scripts | `src/` (see `docs/ASSETS_AND_AUDIO.md`) |
+| Audio mix | `audio/reborn_ep01_audio.wav` (+ `audio/voices/voice_01.wav ... voice_13.wav`) - see `audio/README.md` |
+| Frames | `frames/<SHOT>/f_####.jpg` (global frame number 1-1020) - not in the repo |
+| Scripts | `src/` and `scripts/` (see `docs/ASSETS_AND_AUDIO.md`) |
+
+Binary files (MP4, WAV, JPG) are not stored in this repo. Use the public links above for the film, subtitles and contact sheet.
 
 ## Story order (same as the reference video)
 
@@ -39,16 +51,6 @@ Built from scratch in Blender 4.2.9 (EEVEE Next). Original models, animation, VF
 | S15 | 939-994 | 39.1-41.4 s | Ren close-up, warm sunrise | "Astoria... I'm coming." |
 | S16 | 995-1020 | 41.4-42.5 s | Title card over the kingdom: NEXT EPISODE | - |
 
-## Watch and download (public links)
-
-| File | Direct link | Backup |
-|---|---|---|
-| Final video (MP4, 38.7 MB) | https://temp.sh/YZWKS/reborn_ep01_ultimate.mp4 | https://gofile.io/d/9doHN1uQ |
-| Subtitles (SRT) | https://envs.sh/KWtSq0Ov.srt | https://temp.sh/KMmJE/reborn_ep01.srt |
-| Contact sheet (JPG) | https://envs.sh/YEXTxHJA.jpg | https://temp.sh/ofkGa/contact_sheet.jpg |
-
-The temp.sh pages play the MP4 inline in a browser (use the download button to save the file). The gofile link is a second copy of the film. The envs.sh links return the raw file. temp.sh keeps files for 3 days.
-
 ## How to rebuild and render
 
 ```bash
@@ -65,6 +67,8 @@ python3 src/assemble.py
 python3 src/qc_check.py
 ```
 
+Helper scripts from the build VM are in `scripts/` (`run_x.sh` runs a command under a private Xvfb display with software GL, `render_queue.sh` renders a shot list, `contact.sh` builds the contact sheet, `stopall.sh` stops render workers). They contain VM-specific paths; adjust them for your machine.
+
 ## Limits and notes
 
 - The look is stylised low-poly with fairly simple armatures and faces. It is a clear step up from the blocky prototype (real rig, hair, faces, clothing trim, scenery, barrier, particles), but it is not film-studio character art.
@@ -72,3 +76,4 @@ python3 src/qc_check.py
 - Music and sound effects are synthesised from code, original, no samples.
 - EEVEE Next ran on software OpenGL (no GPU on this machine). One 1080p frame took about 8-10 s solo, 20-60 s when several frames rendered in parallel. The full 1020-frame render took place in this session and finished.
 - All 1020 frames are real renders at 1920x1080. Nothing is upscaled, interpolated or duplicated.
+- `src/audio_build.py` writes voice files to `audio/voice_XX.wav`; in the delivered folder they were moved to `audio/voices/voice_XX.wav`.
